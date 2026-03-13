@@ -1,0 +1,19 @@
+name: Ejercicio introduccion INDRA
+
+on:
+  push:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+
+ steps:
+  - name: checkout repositorio
+    uses: actions/checkout@v4
+
+  - name: Mensaje
+    run: echo "Estoy ejecutando un workflow"
+
+  - name: Ejecutar script de bash
+    run: chmod +x scripts/init.sh ./scripts/init.sh
